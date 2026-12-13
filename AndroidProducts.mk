@@ -1,5 +1,5 @@
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_gtowifi.mk
+    $(LOCAL_DIR)/pbrp_gtowifi.mk
 
 COMMON_LUNCH_CHOICES := \
     twrp_gtowifi-eng \
